@@ -1,6 +1,6 @@
 ### Communicating with GameObjects in Unity 3D scenes
 
-UniCHIP uses the command and message patterns to enable communications between one or more virtual machines and your scene.
+UniCHIP8 uses the command and message patterns to enable communications between one or more virtual machines and your scene.
 
 * The [UniCHIP8Router](https://github.com/psema4/unichip8/blob/master/Assets/UniCHIP8/Scripts/UniCHIP8Router.cs) component operates as a simple text-based message broker; it maintains a registry of connected nodes
 * The [UniCHIP8Node](https://github.com/psema4/unichip8/blob/master/Assets/UniCHIP8/Scripts/UniCHIP8Node.cs) component connects it's attached GameObject to a UniCHIP8Router and processes messages
