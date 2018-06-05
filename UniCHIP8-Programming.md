@@ -1,5 +1,3 @@
-Introduction
-
 ### How UniCHIP8 communicates with GameObjects in Unity 3D scenes
 
 UniCHIP8 leverages the command and messaging patterns to enable communications between a UniCHIP8 component and your scene.
