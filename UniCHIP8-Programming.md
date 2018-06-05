@@ -1,0 +1,39 @@
+Introduction
+
+### How UniCHIP8 communicates with GameObjects in Unity 3D scenes
+
+UniCHIP8 leverages the command and messaging patterns to enable communications between a UniCHIP8 component and your scene.
+
+* The UniCHIP8Router component operates as a simple text-based message broker; it maintains a registry of connected nodes
+* The UniCHIP8Node component connects it's attached GameObject to a UniCHIP8Router and processes messages
+* The UniCHIP8 component is the CHIP-8 virtual machine; it inherits from UniCHIP8Node and attaches to a router
+
+### Conventions
+
+* CHIP-8 rom file extension: .ch8
+* UniCHIP8 rom file extension: .uc8
+* Octo CHIP-8 rom source file extension: .8o
+* UniCHIP8 rom source file extension: .u8o
+* UniCHIP8 strings are null-terminated and must not be greater than 32 characters
+* UniCHIP8 extended opcodes must have the I register set to the beginning of a string; the string should contain the name of a Unity GameObject
+
+### Memory Map
+
+| hex    (dec)  | description |
+|---------------|-------------|
+| 0x0000 (0000) | CHIP-8 reserved space starts |
+| 0x01FF (0511) | CHIP-8 reserved space ends |
+| 0x0200 (0512) | Boot address |
+| 0x0000 (0000) | ... |
+| 0x0D50 (3408) | Data port starts |
+| 0x0D6F (3440) | Data port ends |
+| 0x0000 (0000) | ... |
+| 0x0000 (3455) | CHIP-8 font data starts |
+| 0x0000 (0000) | CHIP-8 font data ends|
+| 0x0000 (0000) | ... |
+| 0x0FFF (4095) | End of RAM |
+
+### Tools
+
+* Modified [Octo compiler for UniCHIP8](https://github.com/psema4/Octo/tree/feature/UniCHIP8)
+* [UniCHIP8 Tools](https://github.com/psema4/unichip8-tools)
