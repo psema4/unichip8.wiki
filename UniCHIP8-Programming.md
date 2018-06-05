@@ -2,9 +2,9 @@
 
 UniCHIP8 leverages the command and messaging patterns to enable communications between a UniCHIP8 component and your scene.
 
-* The UniCHIP8Router component operates as a simple text-based message broker; it maintains a registry of connected nodes
-* The UniCHIP8Node component connects it's attached GameObject to a UniCHIP8Router and processes messages
-* The UniCHIP8 component is the CHIP-8 virtual machine; it inherits from UniCHIP8Node and attaches to a router
+* The [UniCHIP8Router](https://github.com/psema4/unichip8/blob/master/Assets/UniCHIP8/Scripts/UniCHIP8Router.cs) component operates as a simple text-based message broker; it maintains a registry of connected nodes
+* The [UniCHIP8Node](https://github.com/psema4/unichip8/blob/master/Assets/UniCHIP8/Scripts/UniCHIP8Node.cs) component connects it's attached GameObject to a UniCHIP8Router and processes messages
+* The [UniCHIP8 component](https://github.com/psema4/unichip8/blob/master/Assets/UniCHIP8/Scripts/UniCHIP8.cs) is the CHIP-8 virtual machine itself; it inherits from UniCHIP8Node and attaches to a router
 
 ### Conventions
 
@@ -12,7 +12,7 @@ UniCHIP8 leverages the command and messaging patterns to enable communications b
 
 [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require that the I register be set to the starting address of a string, the name of a Unity GameObject, prior to being called.
 
-Several [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require values be set in registers V0-V3 prior to be being called.
+Several UniCHIP8 extended opcodes require values be set in registers V0-V3 prior to be being called.
 
 #### Strings
 
