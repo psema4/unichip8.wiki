@@ -10,9 +10,9 @@ UniCHIP8 leverages the command and messaging patterns to enable communications b
 
 ### Conventions
 
-UniCHIP8 extended opcodes require that the I register be set to the starting address of a string, the name of a Unity GameObject, prior to being called.
+[UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require that the I register be set to the starting address of a string, the name of a Unity GameObject, prior to being called.
 
-Several UniCHIP8 extended opcodes require values be set in registers V0-V3 prior to be being called.
+Several [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require values be set in registers V0-V3 prior to be being called.
 
 UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 
