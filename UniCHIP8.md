@@ -1,1 +1,0 @@
-UniCHIP8 is a CHIP-8 implementation for Unity 3D.
