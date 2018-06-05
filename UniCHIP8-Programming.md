@@ -10,20 +10,15 @@ UniCHIP8 leverages the command and messaging patterns to enable communications b
 
 ### Conventions
 
+#### Calling the UniCHIP8 Extensions
+
 [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require that the I register be set to the starting address of a string, the name of a Unity GameObject, prior to being called.
 
 Several [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require values be set in registers V0-V3 prior to be being called.
 
+### Strings
+
 UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
-
-File naming:
-
-| extension | file type |
-|-----------|-------------|
-| filename.ch8 | CHIP-8 rom |
-| filename.uc8 | UniCHIP8 rom |
-| filename.8o | Octo CHIP-8 rom source |
-| filename.u8o | Octo UniCHIP8 rom source|
 
 ### Memory Map
 
@@ -40,6 +35,15 @@ File naming:
 | 0x0DCE (3534) | CHIP-8 font data ends|
 |   | ... |
 | 0x0FFF (4095) | End of RAM |
+
+### File Naming
+
+| extension | file type |
+|-----------|-------------|
+| filename.ch8 | CHIP-8 rom |
+| filename.uc8 | UniCHIP8 rom |
+| filename.8o | Octo CHIP-8 rom source |
+| filename.u8o | Octo UniCHIP8 rom source|
 
 ### Tools
 
