@@ -14,11 +14,11 @@ UniCHIP8 leverages the command and messaging patterns to enable communications b
 
 Several [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniCHIP8-Opcodes) require values be set in registers V0-V3 prior to be being called.
 
-### Strings
+#### Strings
 
 UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 
-### Memory Map
+#### Memory Map
 
 | hex    (dec)  | description |
 |---------------|-------------|
