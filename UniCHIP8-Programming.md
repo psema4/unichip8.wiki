@@ -18,7 +18,7 @@ Several [UniCHIP8 extended opcodes](https://github.com/psema4/unichip8/wiki/UniC
 
 UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 
-#### Memory Map
+#### Memory Layout
 
 | hex    (dec)  | description |
 |---------------|-------------|
@@ -34,7 +34,7 @@ UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 |   | ... |
 | 0x0FFF (4095) | End of RAM |
 
-### File Naming
+#### File Naming
 
 | extension | file type |
 |-----------|-------------|
