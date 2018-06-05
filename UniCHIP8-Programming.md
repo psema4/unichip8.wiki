@@ -10,12 +10,20 @@ UniCHIP8 leverages the command and messaging patterns to enable communications b
 
 ### Conventions
 
-* CHIP-8 rom file extension: .ch8
-* UniCHIP8 rom file extension: .uc8
-* Octo CHIP-8 rom source file extension: .8o
-* UniCHIP8 rom source file extension: .u8o
-* UniCHIP8 strings are null-terminated and must not be greater than 32 characters
-* UniCHIP8 extended opcodes must have the I register set to the beginning of a string; the string should contain the name of a Unity GameObject
+UniCHIP8 extended opcodes require that the I register be set to the starting address of a string, the name of a Unity GameObject, prior to being called.
+
+Several UniCHIP8 extended opcodes require values be set in registers V0-V3 prior to be being called.
+
+UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
+
+File naming:
+
+| extension | file type |
+|-----------|-------------|
+| filename.ch8 | CHIP-8 rom |
+| filename.uc8 | UniCHIP8 rom |
+| filename.8o | Octo CHIP-8 rom source |
+| filename.u8o | Octo UniCHIP8 rom source|
 
 ### Memory Map
 
