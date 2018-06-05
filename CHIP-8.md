@@ -1,0 +1,1 @@
+> "There is a CHIP-8 implementation for almost every platform, as well as some development tools. Despite this, there are only a small number of games for the CHIP-8." - [Wikipedia](https://en.wikipedia.org/wiki/CHIP-8#CHIP-8_today)
