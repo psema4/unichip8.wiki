@@ -1,4 +1,4 @@
-### Communicating with GameObjects in Unity 3D scenes
+### Communicating with GameObjects
 
 UniCHIP8 uses the command and message patterns to enable communications between one or more virtual machines and your scene.
 
