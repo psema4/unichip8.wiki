@@ -24,13 +24,13 @@ UniCHIP8 leverages the command and messaging patterns to enable communications b
 | 0x0000 (0000) | CHIP-8 reserved space starts |
 | 0x01FF (0511) | CHIP-8 reserved space ends |
 | 0x0200 (0512) | Boot address |
-| 0x0000 (0000) | ... |
+|   | ... |
 | 0x0D50 (3408) | Data port starts |
 | 0x0D6F (3440) | Data port ends |
-| 0x0000 (0000) | ... |
-| 0x0000 (3455) | CHIP-8 font data starts |
-| 0x0000 (0000) | CHIP-8 font data ends|
-| 0x0000 (0000) | ... |
+|   | ... |
+| 0x0D7F (3455) | CHIP-8 font data starts |
+| 0x0DCE (3534) | CHIP-8 font data ends|
+|   | ... |
 | 0x0FFF (4095) | End of RAM |
 
 ### Tools
