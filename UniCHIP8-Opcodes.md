@@ -1,8 +1,9 @@
 | opcode | mnemonic | description |
 |--------|----------|-------------|
 | 0E00 | test  | test router |
-| 0E01 | call | the method name to call on the GameObject should be in the string starting at the address held in v0 and v1 |
-| 0E02 | send | send the bytes in the dataport to the targetGameObject |
+| 0E01 | call | call a method on the gameObject. v0-v1 should point to the address of the string containing the the method name |
+| 0E02 | broadcast | calls a method on the gameObject and all it's children. v0-v1 should point to the address of the string containing the the method name |
+| 0E03 | send | send the bytes in the dataport to the targetGameObject |
 | ... | | |
 | 0E1N | moveX | targetGameObject.transform.position.x = vN |
 | 0E2N | moveY | targetGameObject.transform.position.y = vN |
