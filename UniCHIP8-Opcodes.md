@@ -1,7 +1,7 @@
 | opcode | mnemonic | description |
 |--------|----------|-------------|
 | 0E1N | moveX | targetGameObject.transform.position.x = vN |
-| 0E2N | moveY | targetGameObject.transform.position.y = vN] |
+| 0E2N | moveY | targetGameObject.transform.position.y = vN |
 | 0E3N | moveZ | targetGameObject.transform.position.z = vN |
 | 0E4N | rotateX | targetGameObject.transform.localRotation.x = vN |
 | 0E5N | rotateY | targetGameObject.transform.localRotation.y = vN |
