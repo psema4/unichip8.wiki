@@ -33,7 +33,7 @@
 | 0EBF | destroy | destroy the targetGameObject |
 | 0EC0 | createDirectionalLight | create an empty targetGameObject with a light component |
 | 0EC1 | createPointLight | create an empty targetGameObject with a light component |
-| ... | | |
+| | | |
 | 0EC3 | createSpotLight | create an empty targetGameObject with a light component |
 | 0EC4 | setLightColor | set the light on targetGameObject to the color in v0-v3 |
 | 0EC5 | setLightIntensity | set the light on targetGameObject to the intensity in v0 |
