@@ -48,23 +48,24 @@ Interrupt handlers should cache register state on entry and restore on exit.
 
 The interrupt table is followed by 64 bytes of space reserved for data passed from the Unity scene for the interrupt handler to process.
 
-| ID | Handler Pointer | Name |
+| ID | Pointer | Name |
+|----|-----------------|------|
 | 0 | 0x0000 | collision |
 | 1 | 0x0002 | data port |
-| 2 | 0x0004 | interrupt 2 |
-| 3 | 0x0006 | interrupt 3 |
-| 4 | 0x0008 | interrupt 4 |
-| 5 | 0x000A | interrupt 5 |
-| 6 | 0x000C | interrupt 6 |
-| 7 | 0x000E | interrupt 7 |
-| 8 | 0x0010 | interrupt 8 |
-| 9 | 0x0012 | interrupt 9 |
-| 10 | 0x0014 | interrupt 10 |
-| 11 | 0x0016 | interrupt 11 |
-| 12 | 0x0018 | interrupt 12 |
-| 13 | 0x001A | interrupt 13 |
-| 14 | 0x001C | interrupt 14 |
-| 15 | 0x001E | interrupt 15 |
+| 2 | 0x0004 |  |
+| 3 | 0x0006 |  |
+| 4 | 0x0008 |  |
+| 5 | 0x000A |  |
+| 6 | 0x000C |  |
+| 7 | 0x000E |  |
+| 8 | 0x0010 |  |
+| 9 | 0x0012 |  |
+| 10 | 0x0014 |  |
+| 11 | 0x0016 |  |
+| 12 | 0x0018 |  |
+| 13 | 0x001A |  |
+| 14 | 0x001C |  |
+| 15 | 0x001E |  |
 
 #### File Naming
 
