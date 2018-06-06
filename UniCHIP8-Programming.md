@@ -18,6 +18,14 @@ Several UniCHIP8 extended opcodes require values be set in registers V0-V3 prior
 
 UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 
+#### Numbers
+
+All numbers (aside from address pointers) in UniCHIP8 are represented by bytes (the set of positive integers from 0 to 255). There are no negative values.
+
+When using the rotate* opcodes, byte value(s) will be scaled such that the value 0xFF (255) represents 360 degrees.
+
+When using the setMaterialColor or setLightColor opcodes, byte value(s) will be normalized to floats in the range of 0f to 1f.
+
 #### Memory Layout
 
 | hex    (dec)  | description |
