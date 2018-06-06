@@ -31,12 +31,12 @@
 | 0EBD | lookAt | targetGameObject looks at another GameObject | 
 | ... | | |
 | 0EBF | destroy | destroy the targetGameObject |
-| 0EC0 | createDirectionalLight | |
-| 0EC1 | createPointLight | |
-| 0EC2 | createAreaLight | |
-| 0EC3 | createSpotLight | |
-| 0EC4 | setLightColor | |
-| 0EC5 | setLightIntensity | |
+| 0EC0 | createDirectionalLight | create an empty targetGameObject with a light component |
+| 0EC1 | createPointLight | create an empty targetGameObject with a light component |
+| ... | | |
+| 0EC3 | createSpotLight | create an empty targetGameObject with a light component |
+| 0EC4 | setLightColor | set the light on targetGameObject to the color in v0-v3 |
+| 0EC5 | setLightIntensity | set the light on targetGameObject to the intensity in v0 |
 | ... | | |
 | 0EF9 | logging | enable or disable logging using v0 as flag |
 | 0EFA | compatibilityMode | enable CHIP-8 compatibility |
