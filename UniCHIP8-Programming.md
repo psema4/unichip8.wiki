@@ -22,7 +22,11 @@ UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 
 | hex    (dec)  | description |
 |---------------|-------------|
-| 0x0000 (0000) | CHIP-8 reserved space starts |
+| 0x0000 (0000) | CHIP-8 reserved space starts; interrupt table starts |
+| 0x001F (0031) | Interrupt table ends |
+| 0x0020 (0032) | Interrupt data starts |
+| 0x005F (0095) | Interrupt data ends |
+|   | ... |
 | 0x01FF (0511) | CHIP-8 reserved space ends |
 | 0x0200 (0512) | Boot address |
 |   | ... |
@@ -30,9 +34,37 @@ UniCHIP8 strings are null-terminated and must not be greater than 32 characters.
 | 0x0D6F (3440) | Data port ends |
 |   | ... |
 | 0x0D7F (3455) | CHIP-8 font data starts |
-| 0x0DCE (3534) | CHIP-8 font data ends|
+| 0x0DCF (3535) | CHIP-8 font data ends|
 |   | ... |
 | 0x0FFF (4095) | End of RAM |
+
+#### Interrupts
+
+When not in strict CHIP-8 compatibility mode, the first 96 bytes of RAM are reserved for interrupt processing.
+
+Each entry in the interrupt table is 2 bytes long and contains a pointer to a subroutine, the interrupt handler, that should be executed when the interrupt is triggered.
+
+Interrupt handlers should cache register state on entry and restore on exit.
+
+The interrupt table is followed by 64 bytes of space reserved for data passed from the Unity scene for the interrupt handler to process.
+
+| ID | Handler Pointer | Name |
+| 0 | 0x0000 | collision |
+| 1 | 0x0002 | data port |
+| 2 | 0x0004 | interrupt 2 |
+| 3 | 0x0006 | interrupt 3 |
+| 4 | 0x0008 | interrupt 4 |
+| 5 | 0x000A | interrupt 5 |
+| 6 | 0x000C | interrupt 6 |
+| 7 | 0x000E | interrupt 7 |
+| 8 | 0x0010 | interrupt 8 |
+| 9 | 0x0012 | interrupt 9 |
+| 10 | 0x0014 | interrupt 10 |
+| 11 | 0x0016 | interrupt 11 |
+| 12 | 0x0018 | interrupt 12 |
+| 13 | 0x001A | interrupt 13 |
+| 14 | 0x001C | interrupt 14 |
+| 15 | 0x001E | interrupt 15 |
 
 #### File Naming
 
