@@ -9,7 +9,7 @@
 | 0E7N | scaleX | targetGameObject.transform.localScale.x = vN |
 | 0E8N | scaleY | targetGameObject.transform.localScale.y = vN |
 | 0E9N | scaleZ | targetGameObject.transform.localScale.z = vN |
-| 0EAN | create | create targetGameObject from prefabsvN |
+| 0EAN | create | create targetGameObject from prefabs[vN] |
 | 0EB0 | createCube | create targetGameObject from a cube primitive |
 | 0EB1 | createSphere | create targetGameObject from a sphere primitive |
 | 0EB2 | createCylinder | create targetGameObject from a cylinder primitive |
