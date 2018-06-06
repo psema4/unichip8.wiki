@@ -27,7 +27,10 @@
 | 0EB9 | reparent | targetGameObject to parentGameObject, whose name is stored in the string at the address pointed to by v0 and v1 |
 | 0EBA | addMaterial | adds a material to targetGameObject |
 | 0EBB | setMaterialColor | sets the targetGameObject main material color |
+| 0EBC | createEmpty | create targetGameObject as an empty GameObject |
+| 0EBD | lookAt | targetGameObject looks at another GameObject | 
 | ... | | |
+| 0EBF | destroy | destroy the targetGameObject |
 | 0EF9 | logging | enable or disable logging using v0 as flag |
 | 0EFA | compatibilityMode | enable CHIP-8 compatibility |
 | 0EFB | clockMultiplier | set the clock multiplier specified in v0 |
