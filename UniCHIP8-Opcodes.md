@@ -31,6 +31,13 @@
 | 0EBD | lookAt | targetGameObject looks at another GameObject | 
 | ... | | |
 | 0EBF | destroy | destroy the targetGameObject |
+| 0EC0 | createDirectionalLight | |
+| 0EC1 | createPointLight | |
+| 0EC2 | createAreaLight | |
+| 0EC3 | createSpotLight | |
+| 0EC4 | setLightColor | |
+| 0EC5 | setLightIntensity | |
+| ... | | |
 | 0EF9 | logging | enable or disable logging using v0 as flag |
 | 0EFA | compatibilityMode | enable CHIP-8 compatibility |
 | 0EFB | clockMultiplier | set the clock multiplier specified in v0 |
