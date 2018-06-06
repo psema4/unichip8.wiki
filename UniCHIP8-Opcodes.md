@@ -1,6 +1,8 @@
 | opcode | mnemonic | description |
 |--------|----------|-------------|
 | 0E00 | test  | test router |
+| 0E01 | call | the method name to call on the GameObject should be in the string starting at the address held in v0 and v1 |
+| 0E02 | send | send the bytes in the dataport to the targetGameObject |
 | ... | | |
 | 0E1N | moveX | targetGameObject.transform.position.x = vN |
 | 0E2N | moveY | targetGameObject.transform.position.y = vN |
@@ -24,8 +26,6 @@
 | 0EB9 | reparent | targetGameObject to parentGameObject, whose name is stored in the string at the address pointed to by v0 and v1 |
 | 0EBA | addMaterial | adds a material to targetGameObject |
 | 0EBB | setMaterialColor | sets the targetGameObject main material color |
-| ... | | |
-| 0EF0 | send | send the bytes in the dataport to the targetGameObject |
 | ... | | |
 | 0EF9 | logging | enable or disable logging using v0 as flag |
 | 0EFA | compatibilityMode | enable CHIP-8 compatibility |
